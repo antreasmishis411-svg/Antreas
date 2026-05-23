@@ -1,0 +1,326 @@
+@media screen and (max-width: 600px){
+
+    .header h1{
+        display: flex;
+        justify-content: flex-start;
+        font-size: 0.8rem;
+    }
+
+    .dropdown{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap:20px;
+    }
+
+
+    #myLinks {
+        display: none;
+    }
+
+
+    .topnav a.icon {
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    .main{
+        text-align: center;
+    }
+
+    .main h1,
+    .main p{
+        font-size: 0.8rem;
+    }
+
+    .videos1{
+        height: auto;
+    }
+
+    .videos2{
+        height: auto;
+    }
+
+    .video1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: scale(0.5);
+    }
+
+    .video2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: scale(0.5);
+    }
+
+    .links{
+        text-align: center;
+        font-size: 0.8rem;
+    }
+
+
+    .product-box{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .image{
+       margin-bottom: 20px;
+        padding-bottom: 15px;
+    }
+
+    .image img{
+        transform: scale(0.8);
+    }
+
+    .image p{
+        margin: 10px 0;
+        font-size: 0.9rem;
+    }
+
+    .btn,.btn2{
+        width:50%;
+        padding: 10px;
+        transform: scale(0.8);
+        object-fit: contain;
+        display: block;
+        margin: 10px auto;
+        position: static;
+        top:0;
+    }
+
+
+
+    .footer{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer h3,
+    .footer p,
+    .footer a{
+        font-size: 0.8rem;
+    }
+
+    .item-container{
+        width: 80%;
+        margin-top:40px ;
+    }
+
+    .cart-container{
+        position: relative;
+        bottom: 68px;
+    }
+
+    .shopping-cart {
+        flex-direction: column;
+
+    }
+
+    .shopping-cart img{
+
+        width: 100%;
+    }
+
+
+    .shopping-cart .cart-type,
+    .shopping-cart .cart-details,
+    .shopping-cart .cart-price{
+        font-size: 1.2rem;
+    }
+
+    .cart-remove{
+        padding: 10px;
+        position: relative;
+        bottom: 20px;
+    }
+
+
+    .cart-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 100px;
+
+    }
+
+    .cart-container h1 {
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+    .cart-container p {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+}
+
+
+@media screen and (min-width: 601px) and (max-width:900px){
+
+    .header h1{
+        display: flex;
+        justify-content: flex-start;
+        font-size: 2rem;
+    }
+
+    .dropdown{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap:20px;
+        position: relative;
+        font-size: 1.8rem;
+    }
+
+
+    .topnav #myLinks{
+        display: none;
+    }
+
+
+    .topnav #myLinks a{
+        font-size: 1.7rem;
+    }
+
+
+    .topnav a{
+        display: block;
+    }
+
+
+    .topnav a.icon {
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+        font-size: 3rem;
+    }
+
+    .main{
+        text-align: center;
+    }
+
+    .main h1,
+    .main p{
+        font-size: 1.5rem;
+    }
+
+
+.footer{
+    flex-direction: column;
+    text-align: center;
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: 354px;
+}
+
+    .item-container {
+        text-align: center;
+        display: block;
+        margin: 0 auto;
+        width: 50%;
+        height: 500px;
+        position: relative;
+        top: 121px;
+    }
+
+    .product-box{
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    .image img{
+        transform: scale(0.8);
+    }
+
+
+    .image p{
+        position: relative;
+        bottom:90px;
+        font-size: 1.9rem;
+    }
+
+    .btn,.btn2{
+        width:70%;
+        padding: 15px;
+        transform: scale(1.6);
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+        position: relative;
+        top:0;
+    }
+
+
+}
+
+
+@media screen and (min-width: 901px){
+
+    .header h1{
+        display: flex;
+        justify-content: flex-start;
+        font-size: 2.7rem;
+    }
+
+    #myLinks{
+        display: flex;
+        gap:20px;
+    }
+
+    #myLinks a{
+        font-size: 1.7rem;
+    }
+
+    .topnav a.icon {
+        display: none;
+    }
+
+    .dropdown{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap:20px;
+        position: relative;
+        font-size: 2rem;
+    }
+
+
+    .item-image
+    {
+        width: 35%;
+    }
+
+
+    .btnCart {
+        border: none;
+        background-color: crimson;
+        color: white;
+        width: 50%;
+        padding: 10px;
+        border-radius: 10px;
+        position: relative;
+        bottom: 44px;
+    }
+
+    .item-container{
+        margin-top: 40px;
+    }
+
+.footer {
+    margin-top: 190px;
+    font-size: 1.4rem;
+}
+
+}

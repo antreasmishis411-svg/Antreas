@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    height:auto;
+}
+
+.header,.header h1{
+    background-color: crimson;
+    color: white;
+    padding: 10px;
+    font-size: 1.5rem;
+}
+
+.dropdown{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap:20px;
+    position: relative;
+    bottom:50px;
+    font-size: 1.5rem;
+}
+
+
+/* Style the navigation menu */
+.topnav {
+    overflow: hidden;
+    background-color: crimson;
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hide the links inside the navigation menu (except for logo/home) */
+.topnav #myLinks {
+    display: block;
+}
+
+.topnav #myLinks a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Style navigation menu links */
+.topnav a {
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+/* Style the hamburger menu */
+.topnav a.icon {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+/* Add a grey background color on mouse-over */
+.topnav a:hover {
+    color: white;
+}
+
+.main{
+    text-align: center;
+}
+
+.main h1{
+    color: dodgerblue;
+}
+
+.videos1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.videos2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    color: white;
+    background-color: dodgerblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top:80px;
+}
+
+
+
+
+.product-box{
+    border-radius: 10px;
+    border:none;
+    padding: 10px;
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+}
+
+
+.image{
+    display: flex;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.24) 0 3px 8px;
+    border-radius: 25px;
+    height: 90%;
+}
+
+.image img{
+    width:100%;
+    height: 50%;
+    object-fit: contain;
+}
+
+.image p{
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.btn,.btn2{
+    background-color: crimson;
+    color: white;
+    width: 50%;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    object-fit: contain;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+.btn{
+   position: relative;
+    top:30px;
+    object-fit: contain;
+}
+
+.btn2{
+    position: relative;
+    top: 50px;
+    object-fit: contain;
+    width: 50%;
+    transform: scale(1);
+}
+
+.btnCart{
+    border: none;
+    background-color: crimson;
+    color: white;
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+
+.item-container{
+    border-radius: 10px;
+    border:none;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0 3px 8px;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    height: 500px;
+    position: relative;
+    top: 50px;
+}
+
+
+.item-image{
+    width:55%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 60px;
+}
+
+.item-type,
+.item-price,
+.item-desc,
+.item-details
+{
+    font-size: 1.3rem;
+    position: relative;
+    bottom: 50px;
+}
+
+.cart-container{
+    object-fit: contain;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shopping-cart{
+    display: flex;
+    box-shadow: rgba(0, 0, 0, 0.24) 0 3px 8px;
+    border-radius: 10px;
+    border:none;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    position: relative;
+    top: 50px;
+    height: 100%;
+}
+
+.cart-type,
+.cart-price,
+.cart-details{
+    font-size: 1.2rem;
+}
+
+
+.cart-image{
+    width:15%;
+    object-fit: contain;
+}
+
+.cart-remove{
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+}

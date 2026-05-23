@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+<div class="header">
+    <div class="navbar">
+        <h1>Shopping Website</h1>
+
+        <div class="dropdown">
+
+            <div class="topnav">
+                <div id="myLinks">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="cart.html">Cart</a>
+                </div>
+
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<div class="item-container">
+
+<img class="item-image">
+<h3 class="item-type"></h3>
+<p class="item-details"></p>
+<p class="item-price"></p>
+<p class="item-desc"></p>
+
+    <button class="btnCart" onclick="addToCart()">Add To Basket</button>
+</div>
+
+
+<script src="item.js"></script>
+
+<div class="footer">
+    <div class="links">
+        <!--Links-->
+        <h3><u>Links</u></h3>
+        <a href="https://www.uclancyprus.ac.cy/student-council/">Student Union</a>
+
+        <br><br>
+        <!--Contact details-->
+    </div>
+
+        <div class="contact">
+        <h3><u>Contact</u></h3>
+        <p>Email: exampleEmail@uclan.ac.uk</p>
+        <p>Phone: 0822 3457779</p>
+        <br>
+        </div>
+
+        <div class="location">
+        <h3><u>Location</u></h3>
+        <p>University of Lancashire</p>
+        <p>Pyla, Cyprus</p>
+        <p>Registered in England</p>
+        <p>Company number: 1234567</p>
+        <p>Registered Charity number: 1234567</p>
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>
