@@ -1,37 +1,49 @@
 #pragma once
-#include "AccessGate.h"
-#include "DisplayBoard.h"
-#include "FireAlarm.h"
-#include "HeatingSystem.h"
-#include "Lift.h"
-#include <string>
+#include <iostream>
+using namespace std;
 
 class Device {
-protected:
 
-	//Attributes
+	//Device Attributes and status
+protected:
 	int id;
-	string manufacturer;
-	string location;
-	bool status = true;
+	string manufacturer = "";
+	string location = "";
+	bool status;
 
 public:
 
-	//Device status
-	virtual void InteractionEvent();
+	//Device Status
+	bool Active() { return status = true; }
+	bool Deactivate() { return status; }
 
-	//Status of device
-	void Activate() { status = true; }
-	void Deactivate() { status = false; }
+	//Virtual Methods
+	virtual void ViewInfo() = 0;
+	virtual void InteractionEvent() = 0;
 
-	//Initialize the objects
-	Device(int ID, string Manufacturer, string Location) {
-		id = ID;
-		manufacturer = Manufacturer;
-		location = Location;
+	//Default Constructor
+	Device() :id(NULL), manufacturer("Unknown"), location("Unknown"), status(false){}
+
+	//Constructor
+	Device(int ID, string Manufacturer, string Location,bool Status);
+
+    //Setter functions
+	void setID(int id);
+	void setManufacturer(string manufacturer);
+	void setLocation(string location);
+	void setStatus(bool status);
+
+	//Getter functions
+	unsigned int getID();
+	string getManufacturer();
+	string getLocation();
+	bool getStatus();
+
+	//Edit function
+	virtual void editDevice();
+
+	//Destructor
+	virtual ~Device() {
+		cout << "Parent Device object is destroyed." << endl;
 	}
-
-
-	//Display device information
-	virtual void ViewInfo();
 };
